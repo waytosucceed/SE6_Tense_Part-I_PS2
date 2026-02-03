@@ -1,0 +1,52 @@
+{
+  "heading": "SE6_Tense Part-I (Writing)",
+  "topics": [
+    {
+      "heading": "Tense Part-I (Writing)",
+      "questions": [
+        {
+          "questionNo": 1,
+          "type": "short",
+          "question": "Create a sentence using the word “Moribund”, which means - At the point of death; in terminal decline; lacking vitality or progress.",
+          "text_area": "",
+          "answer": ["The once‑thriving newspaper is now moribund, struggling to survive in the digital age."]
+        },
+        {
+          "questionNo": 2,
+          "type": "short",
+          "question": "Create a sentence using the word “Extricate”, which means - To free or release someone or something from difficulty, entanglement, or constraint.",
+          "text_area": "",
+          "answer": ["The firefighter managed to extricate the child from the wrecked car just in time."]
+        },
+        {
+          "questionNo": 3,
+          "type": "short",
+          "question": "Create a sentence using the word “Disconcerted”, which means - Disturbed, unsettled, or thrown off balance; feeling uneasy or confused.",
+          "text_area": "",
+          "answer": ["He felt disconcerted when the audience suddenly laughed at a moment he hadn’t intended to be humorous."]
+        },
+        {
+          "questionNo": 4,
+          "type": "short",
+          "question": "Create a sentence using the word “Stoical”, which means - Enduring pain or hardship without showing feelings or complaining; calm and unemotional.",
+          "text_area": "",
+          "answer": ["Despite the harsh winter and constant setbacks, the mountaineer remained stoical, never complaining about the hardships."]
+        },
+        {
+          "questionNo": 5,
+          "type": "long",
+          "question": "Write about a time you got rewarded for something unexpected. It can be any reward/praise etc. <br>Word limit 100-150<br>After writing, pick 3 sentences and transform them into either the simple present or future tense.",
+          "text_area": "",
+          "answer": [""]
+        },
+        {
+          "questionNo": 6,
+          "type": "long",
+          "question": "Read the following passage. It uses the simple past tense. Now, rewrite it into either the simple past or simple future tense.<br>You are free to change sentences however you want, as long as they are grammatically correct and make sense as a passage.  <br><br><b>My First Cooking Experience</b><br>Yesterday, I decided to make breakfast for my family. I woke up early and went to the kitchen quietly. I cracked three eggs into a bowl and whisked them with a fork. Then I added some milk and salt to the mixture.<br>I heated a pan on the stove and poured the eggs in. The eggs sizzled and smelled wonderful. I scrambled them gently with a spatula. Meanwhile, I toasted some bread in the toaster. I also sliced fresh tomatoes and arranged them on a plate.<br>When everything was ready, I called my parents. They came to the dining table and looked surprised. My mom smiled and hugged me. Dad said the scrambled eggs tasted delicious. I felt really proud of myself.",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
